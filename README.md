@@ -6,8 +6,9 @@ Coursework for Predictive Learning at NTNU.
 
 ```text
 Predictive_Learning/
-├── hw1/    Homework 1: Risk Minimization + Model Selection
-└── hw2/    Homework 2: VC Theory and Its Applications
+├── hw1/      Homework 1: Risk Minimization + Model Selection
+├── hw2/      Homework 2: VC Theory and Its Applications
+└── project/  Course project: midterm research proposal (slides + speaker script)
 ```
 
 Lecture materials (`Materials/`) are kept local and not tracked.
@@ -69,3 +70,27 @@ uv run --no-project --isolated --with-requirements requirements-lock.txt python 
 ```
 
 Outputs (CSV, JSON, and figures) are written to `hw2/results/`.
+
+## Course Project
+
+Midterm research proposal: *Impact of Weather Information Availability on One-Hour-Ahead Bike-Sharing Demand Forecasting: A Cross-Model Study*, using the Seoul Bike Sharing Demand dataset (`project/data/SeoulBikeData.csv`).
+
+| File | Description |
+| --- | --- |
+| `project/presentation.qmd` | Slide source (Quarto reveal.js; styled by `theme.scss`, `cover.css`) |
+| `project/presentation.pptx` | PowerPoint deck, generated from `project/pptx/` |
+| `project/presentation.pdf` | PDF export of the deck |
+| `project/presentation.html` | Rendered reveal.js version (assets in `presentation_files/`) |
+| `project/presentation_script.pdf` | Speaker script |
+| `project/eq/` | Equation SVGs used in the slides |
+
+### Rebuild the PowerPoint deck
+
+```bash
+cd project/pptx
+npm install
+node make_pptx.mjs      # writes ../presentation.pptx
+./export_check.sh       # optional: export PDF via PowerPoint (macOS) and rasterise pages
+```
+
+See `project/pptx/REVISION_NOTES.md` for layout and equation-rendering notes. The reveal.js version is rebuilt with `quarto render project/presentation.qmd`.
