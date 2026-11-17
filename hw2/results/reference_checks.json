@@ -1,0 +1,141 @@
+{
+  "problem2": {
+    "dataset_2004_max_abs_diff": 1.1102230246251565e-14,
+    "dataset_2004_rows": [
+      241,
+      241,
+      243
+    ],
+    "dataset_2005_max_abs_diff": 1.1102230246251565e-14,
+    "dataset_2005_rows": [
+      243,
+      243,
+      245
+    ],
+    "linear_vs_sklearn_max_abs_diff": 1.1102230246251565e-16,
+    "quadratic_vs_sklearn_C1e12_max_abs_diff": 1.7978804833784778e-09,
+    "quadratic_vs_scipy_bfgs_max_abs_diff": 1.4737116638130487e-08,
+    "quadratic_nll_ours_vs_bfgs": [
+      0.6832686165653998,
+      0.6832686165653998
+    ],
+    "Linear_gain_recomputed_pct": [
+      21.098142299495002,
+      21.098142299495002
+    ],
+    "Quadratic_gain_recomputed_pct": [
+      14.243497757411783,
+      14.243497757411783
+    ]
+  },
+  "problem1": {
+    "library_versions": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "mpmath": "1.4.1"
+    },
+    "sklearn_LinearRegression_default_tol": 1e-06,
+    "loo_closed_form_vs_sklearn_LeaveOneOut_max_rel_diff_m0_8": 1.0420124260566002e-11,
+    "loo_closed_form_vs_sklearn_tol1e-12_max_rel_diff_m0_10": 4.849727625543173e-10,
+    "loo_exact_arithmetic_comparison_n30": [
+      {
+        "m": 8,
+        "dof": 17,
+        "exact_100_digit": 341.8118825373073,
+        "closed_form_orthonormal": 341.8118829398261,
+        "sklearn_LinearRegression_default_tol": 341.811882938917,
+        "sklearn_LinearRegression_tol_1e_12": 341.811882938917,
+        "brute_force_refits": 341.811882938917
+      },
+      {
+        "m": 9,
+        "dof": 19,
+        "exact_100_digit": 14470.537286736051,
+        "closed_form_orthonormal": 14470.537389961135,
+        "sklearn_LinearRegression_default_tol": 220.60643589726547,
+        "sklearn_LinearRegression_tol_1e_12": 14470.537388672596,
+        "brute_force_refits": 14470.537388672596
+      },
+      {
+        "m": 10,
+        "dof": 21,
+        "exact_100_digit": 12352.202804862349,
+        "closed_form_orthonormal": 12352.201820829963,
+        "sklearn_LinearRegression_default_tol": 166.5805355249994,
+        "sklearn_LinearRegression_tol_1e_12": 12352.201814839482,
+        "brute_force_refits": 12352.201814839482
+      }
+    ],
+    "note": "These DoF (17-21 at n = 30) lie outside the Problem 1 candidate range; they only test the LOO formula. sklearn 1.9.1 passes LinearRegression.tol (default 1e-6) as the singular-value cutoff of its dense least-squares solver, which truncates the near-rank-deficient leave-one-out refits at DoF >= 19; with tol=1e-12 it agrees with the exact value. The difference is a configurable cutoff, not a disagreement about the model.",
+    "trainmse_error_vs_exact_raw_basis": [
+      {
+        "scenario": "noise_n30",
+        "rep": 0,
+        "n": 30,
+        "m": 3,
+        "dof": 7,
+        "raw_cond": 516704.8116404345,
+        "raw_numerical_rank": 7,
+        "trainmse_relerr_float64_raw_basis": 3.1882919309598696e-14,
+        "trainmse_relerr_float64_orthonormal_basis": 1.4492236049817588e-15
+      },
+      {
+        "scenario": "noise_n30",
+        "rep": 0,
+        "n": 30,
+        "m": 6,
+        "dof": 13,
+        "raw_cond": 582205463028.1364,
+        "raw_numerical_rank": 13,
+        "trainmse_relerr_float64_raw_basis": 1.2951170481746121e-06,
+        "trainmse_relerr_float64_orthonormal_basis": 9.749488893424026e-14
+      },
+      {
+        "scenario": "noise_n30",
+        "rep": 0,
+        "n": 30,
+        "m": 7,
+        "dof": 15,
+        "raw_cond": 43209324691461.414,
+        "raw_numerical_rank": 15,
+        "trainmse_relerr_float64_raw_basis": 2.1722891984885534e-05,
+        "trainmse_relerr_float64_orthonormal_basis": 1.8061023897727954e-12
+      },
+      {
+        "scenario": "sinesq_n100",
+        "rep": 0,
+        "n": 100,
+        "m": 10,
+        "dof": 21,
+        "raw_cond": 2.8967053075373044e+16,
+        "raw_numerical_rank": 18,
+        "trainmse_relerr_float64_raw_basis": 0.0009117633134461926,
+        "trainmse_relerr_float64_orthonormal_basis": 4.436249624490973e-16
+      },
+      {
+        "scenario": "sinesq_n100",
+        "rep": 0,
+        "n": 100,
+        "m": 17,
+        "dof": 35,
+        "raw_cond": 6.793658846196335e+16,
+        "raw_numerical_rank": 22,
+        "trainmse_relerr_float64_raw_basis": 0.22530532217376956,
+        "trainmse_relerr_float64_orthonormal_basis": 3.191623425593514e-12
+      },
+      {
+        "scenario": "sinesq_n100",
+        "rep": 0,
+        "n": 100,
+        "m": 24,
+        "dof": 49,
+        "raw_cond": 8.685623422579242e+16,
+        "raw_numerical_rank": 26,
+        "trainmse_relerr_float64_raw_basis": 0.5633053144608635,
+        "trainmse_relerr_float64_orthonormal_basis": 1.21624793196282e-10
+      }
+    ],
+    "vc_penalty_vs_textbook_fig4_9_max_abs_diff": 4.9755265806084026e-05
+  }
+}

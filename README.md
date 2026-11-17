@@ -6,7 +6,8 @@ Coursework for Predictive Learning at NTNU.
 
 ```text
 Predictive_Learning/
-└── hw1/    Homework 1: Risk Minimization + Model Selection
+├── hw1/    Homework 1: Risk Minimization + Model Selection
+└── hw2/    Homework 2: VC Theory and Its Applications
 ```
 
 Lecture materials (`Materials/`) are kept local and not tracked.
@@ -46,3 +47,25 @@ uv run --with pytest pytest test_classification.py test_regression.py
 uv run sklearn_reference_check.py
 uv run sklearn_reference_problem_2_8_check.py
 ```
+
+## Homework 2
+
+| Problem | Topic | Script |
+| --- | --- | --- |
+| 1 | Model selection (FPE, GCV, VC, leave-one-out CV) for trigonometric polynomial regression, following Sec. 4.4 | `problem1_model_selection.py` |
+| 2 | Trading FIGRX with a linear and a quadratic classifier trained on 2004 and tested on 2005 | `problem2_trading.py` |
+
+- Submission PDF: `hw2/Homework2_61547048S_黃竑喆.pdf`
+- Report source: `hw2/report/final_homework2.md`
+- Setup, reproduction commands, results, and methodology notes: [`hw2/README.md`](hw2/README.md)
+
+### Run
+
+```bash
+cd hw2
+uv run --no-project --isolated --with-requirements requirements-lock.txt python problem1_model_selection.py
+uv run --no-project --isolated --with-requirements requirements-lock.txt python problem2_trading.py
+uv run --no-project --isolated --with-requirements requirements-lock.txt python -m pytest tests
+```
+
+Outputs (CSV, JSON, and figures) are written to `hw2/results/`.

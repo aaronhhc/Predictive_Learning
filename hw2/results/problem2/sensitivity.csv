@@ -1,0 +1,16 @@
+variant,strategy,n_train_base,n_fit,n_test,gain_pct,exposure
+"primary (Close, within-year)",Linear,241,241,243,21.098142299495002,0.8271604938271605
+"primary (Close, within-year)",Quadratic,241,241,243,14.243497757411783,0.7818930041152263
+"primary (Close, within-year)",Buy-and-Hold,241,0,243,15.127272727272679,1.0
+year-boundary bridge (2005-01-04 change uses 2004-12-31 close),Linear,241,241,244,21.098142299495002,0.8237704918032787
+year-boundary bridge (2005-01-04 change uses 2004-12-31 close),Quadratic,241,241,244,14.243497757411783,0.7786885245901639
+year-boundary bridge (2005-01-04 change uses 2004-12-31 close),Buy-and-Hold,241,0,244,14.918334479794492,1.0
+Adj Close instead of Close,Linear,241,241,243,28.459936533497988,0.8395061728395061
+Adj Close instead of Close,Quadratic,241,241,243,23.150615496657135,0.7860082304526749
+Adj Close instead of Close,Buy-and-Hold,241,0,243,21.77360558442367,1.0
+zero-change training days labelled UP (quadratic only),Linear,241,241,243,21.098142299495002,0.8271604938271605
+zero-change training days labelled UP (quadratic only),Quadratic,241,241,243,15.513300687225605,0.8518518518518519
+zero-change training days labelled UP (quadratic only),Buy-and-Hold,241,0,243,15.127272727272679,1.0
+zero-change training days excluded (quadratic only),Linear,241,241,243,21.098142299495002,0.8271604938271605
+zero-change training days excluded (quadratic only),Quadratic,241,234,243,16.38377706711074,0.8271604938271605
+zero-change training days excluded (quadratic only),Buy-and-Hold,241,0,243,15.127272727272679,1.0

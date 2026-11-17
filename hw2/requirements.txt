@@ -1,0 +1,5 @@
+numpy
+matplotlib
+mpmath
+gmpy2
+pytest

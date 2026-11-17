@@ -1,0 +1,85 @@
+{
+  "master_seed": 20261117,
+  "n_reps": 300,
+  "n_test": 1000,
+  "rank_tol": 1e-10,
+  "loo_tol": 1e-09,
+  "seed_rule": "SeedSequence([master_seed, scenario_index, rep]).spawn(2) -> (training stream, test stream)",
+  "scenarios": {
+    "noise_n30": {
+      "n": 30,
+      "sigma": 1.0,
+      "m_max_half": 7,
+      "max_dof_half": 15,
+      "m_max_full": 13,
+      "max_dof_full": 27,
+      "n_reps": 300,
+      "ranges": {
+        "half": {
+          "n_inadmissible": 0,
+          "n_vc_infinite": 0,
+          "n_loo_undefined": 20,
+          "candidates_per_rep": 8
+        },
+        "full": {
+          "n_inadmissible": 0,
+          "n_vc_infinite": 1200,
+          "n_loo_undefined": 1160,
+          "candidates_per_rep": 14
+        }
+      }
+    },
+    "sinesq_n100": {
+      "n": 100,
+      "sigma": 0.2,
+      "m_max_half": 24,
+      "max_dof_half": 49,
+      "m_max_full": 48,
+      "max_dof_full": 97,
+      "n_reps": 300,
+      "ranges": {
+        "half": {
+          "n_inadmissible": 0,
+          "n_vc_infinite": 0,
+          "n_loo_undefined": 1451,
+          "candidates_per_rep": 25
+        },
+        "full": {
+          "n_inadmissible": 12,
+          "n_vc_infinite": 2700,
+          "n_loo_undefined": 8585,
+          "candidates_per_rep": 49
+        }
+      }
+    },
+    "noise_n100": {
+      "n": 100,
+      "sigma": 1.0,
+      "m_max_half": 24,
+      "max_dof_half": 49,
+      "m_max_full": 48,
+      "max_dof_full": 97,
+      "n_reps": 300,
+      "ranges": {
+        "half": {
+          "n_inadmissible": 0,
+          "n_vc_infinite": 0,
+          "n_loo_undefined": 1415,
+          "candidates_per_rep": 25
+        },
+        "full": {
+          "n_inadmissible": 4,
+          "n_vc_infinite": 2700,
+          "n_loo_undefined": 8544,
+          "candidates_per_rep": 49
+        }
+      }
+    }
+  },
+  "figures": [
+    "fig_4_10_noise_n30.png",
+    "fig_4_11_n100.png",
+    "fig_S1_full_candidate_range.png"
+  ],
+  "runtime_seconds": 13.3
+}

@@ -1,0 +1,49 @@
+{
+  "master_seed": 20261117,
+  "n_reps": 300,
+  "n_test": 1000,
+  "rank_tol": 1e-10,
+  "loo_tol": 1e-09,
+  "candidate_range": "DoF = 2m + 1 <= n/2 (conservative implementation choice; validated range)",
+  "seed_rule": "SeedSequence([master_seed, scenario_index, rep]).spawn(2) -> (training stream, test stream)",
+  "scenarios": {
+    "noise_n30": {
+      "n": 30,
+      "sigma": 1.0,
+      "m_max": 7,
+      "max_dof": 15,
+      "n_reps": 300,
+      "candidates_per_rep": 8,
+      "n_inadmissible": 0,
+      "n_vc_infinite": 0,
+      "n_loo_excluded_by_tolerance": 20
+    },
+    "sinesq_n100": {
+      "n": 100,
+      "sigma": 0.2,
+      "m_max": 24,
+      "max_dof": 49,
+      "n_reps": 300,
+      "candidates_per_rep": 25,
+      "n_inadmissible": 0,
+      "n_vc_infinite": 0,
+      "n_loo_excluded_by_tolerance": 1451
+    },
+    "noise_n100": {
+      "n": 100,
+      "sigma": 1.0,
+      "m_max": 24,
+      "max_dof": 49,
+      "n_reps": 300,
+      "candidates_per_rep": 25,
+      "n_inadmissible": 0,
+      "n_vc_infinite": 0,
+      "n_loo_excluded_by_tolerance": 1415
+    }
+  },
+  "figures": [
+    "fig_4_10_noise_n30.png",
+    "fig_4_11_n100.png"
+  ],
+  "runtime_seconds": 4.6
+}

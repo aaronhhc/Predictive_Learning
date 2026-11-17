@@ -1,0 +1,170 @@
+{
+  "calendar_policy": "aligned = dates present in GSPC, EURUSD and FIGRX of the same calendar year; changes use the previous aligned date; example (t): features = changes at t, target = FIGRX change at the next aligned date",
+  "price_field": "Close (primary); Adj Close only in the sensitivity run",
+  "counts": {
+    "2004": {
+      "gspc_rows": 252,
+      "eurusd_rows": 250,
+      "figrx_rows": 252,
+      "aligned_dates": 243,
+      "daily_changes": 242,
+      "lagged_examples": 241,
+      "dropped_first_date_no_previous_close": 1,
+      "dropped_last_date_no_next_day_target": 1
+    },
+    "2005": {
+      "gspc_rows": 252,
+      "eurusd_rows": 250,
+      "figrx_rows": 252,
+      "aligned_dates": 245,
+      "daily_changes": 244,
+      "lagged_examples": 243,
+      "dropped_first_date_no_previous_close": 1,
+      "dropped_last_date_no_next_day_target": 1
+    }
+  },
+  "instructor_note_2004_rows": 243,
+  "first_last": {
+    "train_first_feature": "2004-01-07",
+    "train_last_feature": "2004-12-30",
+    "train_first_target": "2004-01-08",
+    "train_last_target": "2004-12-31",
+    "test_first_feature": "2005-01-05",
+    "test_last_feature": "2005-12-29",
+    "test_first_target": "2005-01-06",
+    "test_last_target": "2005-12-30",
+    "aligned_2004_first_last": [
+      "2004-01-06",
+      "2004-12-31"
+    ],
+    "aligned_2005_first_last": [
+      "2005-01-04",
+      "2005-12-30"
+    ]
+  },
+  "labels": {
+    "train_up": 124,
+    "train_down": 117,
+    "train_zero_change_labelled_down": 7,
+    "test_up": 132,
+    "test_down": 111,
+    "test_zero_change_labelled_down": 4
+  },
+  "linear_model": {
+    "w0": 0.06002321534222768,
+    "w1_gspc": 0.08843412830763044,
+    "w2_eurusd": -0.0033276899613376514
+  },
+  "quadratic_model": {
+    "w0": 0.25615976737225216,
+    "w1": 0.14570042981677125,
+    "w2": 0.18203910683147,
+    "w3": -0.10567940782241034,
+    "w4": -0.29407355612284164,
+    "w5": 0.22118248495134452,
+    "fit_info": {
+      "iterations": 5,
+      "grad_inf_norm": 2.7167707003226865e-17,
+      "mean_nll": 0.6832686165653998,
+      "cond_hessian": 7.204363720788051
+    }
+  },
+  "classification": {
+    "linear_train": {
+      "accuracy": 0.5228215767634855,
+      "pred_up_fraction": 0.8257261410788381,
+      "actual_up_fraction": 0.5145228215767634
+    },
+    "linear_test": {
+      "accuracy": 0.5596707818930041,
+      "pred_up_fraction": 0.8271604938271605,
+      "actual_up_fraction": 0.5432098765432098
+    },
+    "quadratic_train": {
+      "accuracy": 0.5477178423236515,
+      "pred_up_fraction": 0.6763485477178424,
+      "actual_up_fraction": 0.5145228215767634
+    },
+    "quadratic_test": {
+      "accuracy": 0.5473251028806584,
+      "pred_up_fraction": 0.7818930041152263,
+      "actual_up_fraction": 0.5432098765432098
+    }
+  },
+  "vc_quantities": {
+    "linear (h = 3)": {
+      "h": 3,
+      "n": 241,
+      "n_over_h": 80.33333333333333,
+      "eta": 0.25766265056033233,
+      "phi_classification": 0.29505182006984154,
+      "regression_penalty": 1.3889825419669544
+    },
+    "quadratic (h = 6)": {
+      "h": 6,
+      "n": 241,
+      "n_over_h": 40.166666666666664,
+      "eta": 0.25766265056033233,
+      "phi_classification": 0.3814120213411881,
+      "regression_penalty": 1.5578165826684551
+    }
+  },
+  "diagnostics": {
+    "corr_gspc_target_train": 0.07143719103751617,
+    "corr_eurusd_target_train": -0.00860727750796509,
+    "corr_gspc_target_test": 0.05831259963007763,
+    "corr_eurusd_target_test": -0.05257404278884703,
+    "linear_boundary_gspc_at_eurusd_0": -0.6787336121347696,
+    "always_up_test_accuracy": 0.5432098765432098,
+    "linear": {
+      "cash_days": 42,
+      "mean_next_day_change_cash_days_pct": -0.11775430998729693,
+      "std_err_cash_days_pct": 0.11183887286167327,
+      "mean_next_day_change_invested_days_pct": 0.09774815931778698,
+      "correct_predictions_test": 136,
+      "in_sample_2004_gain_pct": 21.999136259132122
+    },
+    "quadratic": {
+      "cash_days": 53,
+      "mean_next_day_change_cash_days_pct": 0.01663274388032908,
+      "std_err_cash_days_pct": 0.08974151136999704,
+      "mean_next_day_change_invested_days_pct": 0.07273770304079616,
+      "correct_predictions_test": 133,
+      "in_sample_2004_gain_pct": 23.95654612718483
+    },
+    "buy_and_hold_2004_gain_pct": 15.337422685585977
+  },
+  "points_outside_plot_range": {
+    "linear_train": 1,
+    "linear_test": 0,
+    "quadratic_train": 1,
+    "quadratic_test": 0
+  },
+  "distribution_day_2005_12_02": {
+    "date": "2005-12-02",
+    "close_change_pct": -4.723178127093472,
+    "adj_close_change_pct": 0.6443062039729845,
+    "linear_invested_that_day": true,
+    "quadratic_invested_that_day": true
+  },
+  "performance_2005": {
+    "Linear": {
+      "gain_pct": 21.098142299495002,
+      "exposure": 0.8271604938271605,
+      "switches": 68,
+      "days": 243
+    },
+    "Quadratic": {
+      "gain_pct": 14.243497757411783,
+      "exposure": 0.7818930041152263,
+      "switches": 80,
+      "days": 243
+    },
+    "Buy-and-Hold": {
+      "gain_pct": 15.127272727272679,
+      "exposure": 1.0,
+      "switches": 0,
+      "days": 243
+    }
+  }
+}
