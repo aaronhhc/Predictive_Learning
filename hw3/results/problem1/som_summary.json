@@ -1,0 +1,96 @@
+{
+  "data": {
+    "file": "data/euro_lang.csv",
+    "raw_shape": [
+      270,
+      17
+    ],
+    "samples": 17,
+    "features": 270,
+    "ones_per_27_dim_block_min_max": [
+      2,
+      3
+    ]
+  },
+  "settings": {
+    "map": "4x4 rectangular, non-toroidal, coordinates in [0,1]^2",
+    "algorithm": "batch SOM",
+    "distance": "Euclidean (input space)",
+    "neighborhood": "Gaussian exp(-d^2/(2 s^2)) on map coordinates",
+    "width_schedule": "s_t = 1.0 * 0.15^(t/69), t = 0..69",
+    "iterations": 70,
+    "initialization": "16 distinct training vectors drawn at random",
+    "seed": 0
+  },
+  "quantization_error": 1.8778207270872798,
+  "occupied_units": 9,
+  "last_iteration_with_assignment_change": 49,
+  "assignment_changed_by_last_update": false,
+  "units": {
+    "(0,0)": [
+      "Finnish",
+      "Estonian"
+    ],
+    "(0,1)": [
+      "Hungarian"
+    ],
+    "(0,2)": [
+      "Polish"
+    ],
+    "(0,3)": [
+      "Czech",
+      "Slovakian",
+      "Croatian"
+    ],
+    "(1,0)": [],
+    "(1,1)": [],
+    "(1,2)": [],
+    "(1,3)": [],
+    "(2,0)": [
+      "French"
+    ],
+    "(2,1)": [],
+    "(2,2)": [],
+    "(2,3)": [
+      "German"
+    ],
+    "(3,0)": [
+      "Portuguese",
+      "Spanish",
+      "Italian"
+    ],
+    "(3,1)": [],
+    "(3,2)": [
+      "English"
+    ],
+    "(3,3)": [
+      "Norwegian",
+      "Swedish",
+      "Danish",
+      "Dutch"
+    ]
+  },
+  "sensitivity": {
+    "seeds": "1..50",
+    "qe_min_median_max": [
+      1.6737182729062263,
+      1.9931139624196728,
+      2.2161532331378146
+    ],
+    "pairs_sharing_a_unit_in_seed0_map__fraction_of_other_seeds_also_sharing": {
+      "Finnish-Estonian": 1.0,
+      "Czech-Slovakian": 1.0,
+      "Czech-Croatian": 0.42,
+      "Slovakian-Croatian": 0.42,
+      "Portuguese-Spanish": 1.0,
+      "Portuguese-Italian": 0.96,
+      "Spanish-Italian": 0.96,
+      "Norwegian-Swedish": 0.7,
+      "Norwegian-Danish": 0.94,
+      "Norwegian-Dutch": 0.7,
+      "Swedish-Danish": 0.74,
+      "Swedish-Dutch": 0.56,
+      "Danish-Dutch": 0.7
+    }
+  }
+}

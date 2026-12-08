@@ -8,6 +8,7 @@ Coursework for Predictive Learning at NTNU.
 Predictive_Learning/
 ├── hw1/      Homework 1: Risk Minimization + Model Selection
 ├── hw2/      Homework 2: VC Theory and Its Applications
+├── hw3/      Homework 3: Optimization + Neural Networks + SOM
 └── project/  Course project: midterm research proposal (slides + speaker script)
 ```
 
@@ -70,6 +71,32 @@ uv run --no-project --isolated --with-requirements requirements-lock.txt python 
 ```
 
 Outputs (CSV, JSON, and figures) are written to `hw2/results/`.
+
+## Homework 3
+
+| Problem | Topic | Script |
+| --- | --- | --- |
+| 1 | Batch SOM (4 × 4) clustering of 17 European languages from encoded body-part words, following Sec. 6.7 | `som_languages.py` |
+| 2 | Backpropagation update rules for MLP classification with the log-likelihood loss (derivation + gradient check) | `backprop.py` |
+| 3 | RBF (Example 6.3) and MLP (Example 6.1) regression of a noisy sine-squared target with 2–25 hidden units | `regression_networks.py` |
+
+- Submission PDF: `hw3/Homework3_61547048S_黃竑喆.pdf`
+- Report source: `hw3/report/final_homework3.md`
+- Setup, reproduction commands, results, and methodology notes: [`hw3/README.md`](hw3/README.md)
+- The Moodle data file `euro_lang.csv` and the course handouts are not tracked; place `euro_lang.csv` at `hw3/data/euro_lang.csv` to rerun Problem 1.
+
+### Run
+
+```bash
+cd hw3
+run() { uv run --no-project --isolated --python 3.13 --with-requirements requirements-lock.txt python "$@"; }
+run som_languages.py
+run backprop.py
+run regression_networks.py
+run -m pytest tests
+```
+
+Outputs (CSV, JSON, and figures) are written to `hw3/results/`.
 
 ## Course Project
 

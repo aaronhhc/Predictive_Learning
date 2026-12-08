@@ -1,0 +1,50 @@
+{
+  "method": "central differences, eps = 1e-6, float64",
+  "relative_error": "|analytic - numeric| / max(1e-8, |analytic| + |numeric|), max over all parameters",
+  "cases": [
+    {
+      "loss": "bce",
+      "hidden": "logistic",
+      "n": 8,
+      "d": 3,
+      "m": 4,
+      "K": 1,
+      "parameters": 21,
+      "loss_value": 0.8343768955848833,
+      "max_relative_error": 2.7995093036952375e-08
+    },
+    {
+      "loss": "bce",
+      "hidden": "tanh",
+      "n": 8,
+      "d": 3,
+      "m": 4,
+      "K": 1,
+      "parameters": 21,
+      "loss_value": 0.6512806808976139,
+      "max_relative_error": 1.0381792312583025e-07
+    },
+    {
+      "loss": "softmax",
+      "hidden": "logistic",
+      "n": 8,
+      "d": 3,
+      "m": 4,
+      "K": 3,
+      "parameters": 31,
+      "loss_value": 1.3920500423946685,
+      "max_relative_error": 3.622117648504198e-08
+    },
+    {
+      "loss": "mse",
+      "hidden": "tanh",
+      "n": 8,
+      "d": 3,
+      "m": 4,
+      "K": 1,
+      "parameters": 21,
+      "loss_value": 1.129635938424518,
+      "max_relative_error": 1.9809235104126258e-08
+    }
+  ]
+}

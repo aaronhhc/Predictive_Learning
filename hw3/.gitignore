@@ -1,0 +1,11 @@
+# Course materials distributed on Moodle: keep them local; do not publish without authorization.
+/HW3.pdf
+/Section_6_7.pdf
+/Example_6_1.pdf
+/Example_6_3.pdf
+/data/euro_lang.csv
+
+# Local build and test artifacts
+__pycache__/
+.pytest_cache/
+/results/problem1/prototypes.csv

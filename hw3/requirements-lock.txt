@@ -1,0 +1,8 @@
+# Exact versions used for the submitted results (Python 3.13.14, macOS arm64).
+# Core: numpy scipy scikit-learn matplotlib; tests: pytest; PDF build: markdown.
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+pytest==9.2.0
+Markdown==3.11.3
